@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Labb 1 - GIK339</title>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <h1>Labb 1</h1>
+    <p>all output skrivs till konsolen (F12).</p>
+
+    <!--
+      reflektion uppgift 1
+
+      webbläsaren läser html uppifrån och ned. ligger script-taggen i head utan
+      attribut körs koden innan body har lästs in och då finns inte elementen än.
+      därför brukar man lägga scriptet sist i body.
+
+      jag har lagt den i head med defer istället. defer gör att filen laddas ned
+      samtidigt som html läses in men koden körs först när hela dokumentet är klart.
+      samma effekt som sist i body fast nedladdningen börjar tidigare.
+    -->
+  </body>
+</html>
